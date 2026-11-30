@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "project_id": "fixture",
+  "updated": "2026-01-01",
+  "policy": "合成夹具，仅用于测试。",
+  "items": [
+    { "id": "fixture-photo", "name": "示例材料", "path": "attachments/placeholder.txt", "status": "present" },
+    { "id": "fixture-pdf", "name": "示例附件", "path": "attachments/placeholder.txt", "status": "present" },
+    { "id": "fixture-missing", "name": "示例缺失", "path": "attachments/missing.txt", "status": "missing" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "company": "示例公司甲",
+  "source_observed": "2026-01-01",
+  "status": "fixture",
+  "output": "示例公司甲.md",
+  "note": "合成模板：演示公司字段映射的形状。",
+  "sections": [
+    {
+      "title": "基本信息",
+      "fields": [
+        { "ref": "basic.name", "label": "姓名" },
+        { "ref": "basic.email", "label": "邮箱" },
+        { "ref": "basic.intent", "label": "求职意向" }
+      ]
+    },
+    {
+      "title": "补充信息",
+      "fields": [
+        { "ref": "alpha.note", "label": "公司补充说明" },
+        { "attachment": "fixture-photo", "label": "个人照片" }
+      ]
+    }
+  ]
+}

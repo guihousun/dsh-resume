@@ -1,0 +1,7 @@
+node_modules/
+.tmp-tracker.json
+test/*.png
+*.log
+.DS_Store
+Thumbs.db
+.playwright-cli/

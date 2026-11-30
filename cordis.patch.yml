@@ -1,0 +1,6 @@
+# dsh-resume：DeepSeek Harness 本地简历工作台（隔离 profile 安装用）。
+# 行按【包名】插入；包由 profile 的 node_modules 解析，不写绝对路径。
+# 首版 writeMode 固定为 off：只读接入，不提供任何写端点。
+- insert:
+    - id: dsh-resume
+      name: dsh-resume

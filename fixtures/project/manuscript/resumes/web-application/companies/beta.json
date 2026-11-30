@@ -1,0 +1,22 @@
+{
+  "company": "示例公司乙",
+  "source_observed": "2026-01-01",
+  "status": "fixture",
+  "output": "示例公司乙.md",
+  "note": "合成模板：第二个公司映射，演示不同字段组合。",
+  "sections": [
+    {
+      "title": "教育",
+      "fields": [
+        { "ref": "education.school", "label": "学校" },
+        { "ref": "education.major", "label": "专业" }
+      ]
+    },
+    {
+      "title": "自我评价",
+      "fields": [
+        { "ref": "evaluation.self", "label": "自我评价", "max": 500 }
+      ]
+    }
+  ]
+}
